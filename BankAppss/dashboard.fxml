@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="CENTER" xmlns="http://javafx.com/javafx">
+
+    <Label text="Bank Dashboard" style="-fx-font-size: 22px;"/>
+
+    <Label fx:id="balanceLabel" text="Balance: $" />
+
+    <TextField fx:id="amountField" promptText="Enter amount"/>
+
+    <Button text="Deposit" onAction="#depositAction"/>
+    <Button text="Withdraw" onAction="#withdrawAction"/>
+    <Button text="Logout" onAction="#logoutAction"/>
+
+</VBox>
